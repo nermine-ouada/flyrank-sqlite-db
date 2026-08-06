@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+uvicorn.log
+ai-version/*.log
+tasks.db
+ai-version/tasks_v1.db
+ai-version/tasks_v2.db
